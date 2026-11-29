@@ -1,9 +1,9 @@
 ---
-name: chinese-ref-crossref-fixer
+name: paper-ref-fixer
 description: 中文论文/开题报告/课程作业 docx 的参考文献"最后一公里"整理：把乱格式参考文献列表规范为 GB/T 7714-2015 风格，重建 Word 自动编号 + 正文上标 REF 交叉引用，输出修复后 docx 与核对报告。触发词：整理参考文献、参考文献格式、交叉引用、GB/T 7714、引用编号、reference formatting。
 ---
 
-# chinese-ref-crossref-fixer — 中文论文参考文献格式整理 + 交叉引用重建
+# paper-ref-fixer — 中文论文参考文献格式整理 + 交叉引用重建
 
 把"论文已写完、文末参考文献格式混乱、正文引用是手打 [n]"的 docx，一步整理为：
 文献列表 Word 自动编号（`[%1]`）+ 每条书签 + 正文上标 `REF` 交叉引用域（可点击跳转、增删条目后编号自动跟随）。
