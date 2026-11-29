@@ -1,0 +1,1261 @@
+{
+  "description": "GB/T 7714 render golden cases from 测试文档.docx (41 reviewed entries). Python and TS renderers must both reproduce expected strings exactly.",
+  "source": "测试文档.docx",
+  "cases": [
+    {
+      "id": "e1",
+      "label_number": 1,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "易树平"
+          },
+          {
+            "lang": "zh",
+            "name": "郭伏"
+          }
+        ],
+        "title": "基础工业工程",
+        "type": "M",
+        "edition": "3版",
+        "place": "北京",
+        "publisher": "机械工业出版社",
+        "year": 2022
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "易树平,郭伏. 基础工业工程[M]. 3版. 北京: 机械工业出版社, 2022.",
+      "warnings": []
+    },
+    {
+      "id": "e2",
+      "label_number": 2,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "汪应洛"
+          }
+        ],
+        "title": "系统工程",
+        "type": "M",
+        "edition": "5版",
+        "place": "北京",
+        "publisher": "机械工业出版社",
+        "year": 2016
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "汪应洛. 系统工程[M]. 5版. 北京: 机械工业出版社, 2016.",
+      "warnings": []
+    },
+    {
+      "id": "e3",
+      "label_number": 3,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Polanyi",
+            "given": "M"
+          }
+        ],
+        "title": "The tacit dimension",
+        "type": "M",
+        "place": "London",
+        "publisher": "Routledge & Kegan Paul",
+        "year": 1966
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "POLANYI M. The tacit dimension[M]. London: Routledge & Kegan Paul, 1966.",
+      "warnings": []
+    },
+    {
+      "id": "e4",
+      "label_number": 4,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Nonaka",
+            "given": "I"
+          },
+          {
+            "lang": "en",
+            "family": "Toyama",
+            "given": "R"
+          },
+          {
+            "lang": "en",
+            "family": "Konno",
+            "given": "N"
+          }
+        ],
+        "title": "SECI, Ba and leadership: A unified model of dynamic knowledge creation",
+        "type": "J",
+        "journal": "Long Range Planning",
+        "year": 2000,
+        "volume": "33",
+        "issue": "1",
+        "pages": "5-34"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "NONAKA I, TOYAMA R, KONNO N. SECI, Ba and leadership: A unified model of dynamic knowledge creation[J]. Long Range Planning, 2000, 33(1): 5-34.",
+      "warnings": []
+    },
+    {
+      "id": "e5",
+      "label_number": 5,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Alavi",
+            "given": "M"
+          },
+          {
+            "lang": "en",
+            "family": "Leidner",
+            "given": "D E"
+          }
+        ],
+        "title": "Knowledge management and knowledge management systems: Conceptual foundations and research issues",
+        "type": "J",
+        "journal": "MIS Quarterly",
+        "year": 2001,
+        "volume": "25",
+        "issue": "1",
+        "pages": "107-136"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "ALAVI M, LEIDNER D E. Knowledge management and knowledge management systems: Conceptual foundations and research issues[J]. MIS Quarterly, 2001, 25(1): 107-136.",
+      "warnings": []
+    },
+    {
+      "id": "e6",
+      "label_number": 6,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Markus",
+            "given": "L M"
+          }
+        ],
+        "title": "Toward a theory of knowledge reuse: Types of knowledge reuse situations and factors in reuse success",
+        "type": "J",
+        "journal": "Journal of Management Information Systems",
+        "year": 2001,
+        "volume": "18",
+        "issue": "1",
+        "pages": "57-93"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "MARKUS L M. Toward a theory of knowledge reuse: Types of knowledge reuse situations and factors in reuse success[J]. Journal of Management Information Systems, 2001, 18(1): 57-93.",
+      "warnings": []
+    },
+    {
+      "id": "e7",
+      "label_number": 7,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Alavi",
+            "given": "M"
+          },
+          {
+            "lang": "en",
+            "family": "Leidner",
+            "given": "D E"
+          },
+          {
+            "lang": "en",
+            "family": "Mousavi",
+            "given": "R"
+          }
+        ],
+        "title": "A knowledge management perspective of generative artificial intelligence",
+        "type": "J",
+        "journal": "Journal of the Association for Information Systems",
+        "year": 2024,
+        "volume": "25",
+        "issue": "1",
+        "pages": "1-12"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "ALAVI M, LEIDNER D E, MOUSAVI R. A knowledge management perspective of generative artificial intelligence[J]. Journal of the Association for Information Systems, 2024, 25(1): 1-12.",
+      "warnings": []
+    },
+    {
+      "id": "e8",
+      "label_number": 8,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Böhm",
+            "given": "K"
+          },
+          {
+            "lang": "en",
+            "family": "Durst",
+            "given": "S"
+          }
+        ],
+        "title": "Knowledge management in the age of generative artificial intelligence — from SECI to GRAI",
+        "type": "J",
+        "journal": "VINE Journal of Information and Knowledge Management Systems",
+        "year": 2026,
+        "volume": "56",
+        "issue": "1",
+        "pages": "106-121"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "BÖHM K, DURST S. Knowledge management in the age of generative artificial intelligence — from SECI to GRAI[J]. VINE Journal of Information and Knowledge Management Systems, 2026, 56(1): 106-121.",
+      "warnings": []
+    },
+    {
+      "id": "e9",
+      "label_number": 9,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "叶文豪"
+          },
+          {
+            "lang": "zh",
+            "name": "刘浏"
+          },
+          {
+            "lang": "zh",
+            "name": "王东波"
+          }
+        ],
+        "title": "大语言模型时代的知识组织范式、能力与模式",
+        "type": "J",
+        "online": true,
+        "journal": "情报理论与实践",
+        "year": 2026,
+        "url": "https://link.cnki.net/urlid/11.1762.G3.20261110.1546.002"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "叶文豪,刘浏,王东波. 大语言模型时代的知识组织范式、能力与模式[J/OL]. 情报理论与实践, 2026. https://link.cnki.net/urlid/11.1762.G3.20261110.1546.002.",
+      "warnings": []
+    },
+    {
+      "id": "e10",
+      "label_number": 10,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "吴娜"
+          },
+          {
+            "lang": "zh",
+            "name": "刘倩"
+          },
+          {
+            "lang": "zh",
+            "name": "王浩"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "知识图谱与Agent融合的古籍辞书知识组织与服务研究",
+        "type": "J",
+        "online": true,
+        "journal": "图书馆杂志",
+        "year": 2026,
+        "url": "https://link.cnki.net/urlid/31.1108.G2.20261026.1035.006"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "吴娜,刘倩,王浩,等. 知识图谱与Agent融合的古籍辞书知识组织与服务研究[J/OL]. 图书馆杂志, 2026. https://link.cnki.net/urlid/31.1108.G2.20261026.1035.006.",
+      "warnings": []
+    },
+    {
+      "id": "e11",
+      "label_number": 11,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "吴康清"
+          },
+          {
+            "lang": "zh",
+            "name": "黄利平"
+          },
+          {
+            "lang": "zh",
+            "name": "李伯舒"
+          },
+          {
+            "lang": "zh",
+            "name": "石金大"
+          }
+        ],
+        "title": "基于故障知识库的机械零部件故障管理支持系统",
+        "type": "J",
+        "journal": "图学学报",
+        "year": 2019,
+        "volume": "40",
+        "issue": "3",
+        "pages": "623-630",
+        "doi": "10.11996/JG.j.2095-302X.2019030623"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "吴康清,黄利平,李伯舒,等. 基于故障知识库的机械零部件故障管理支持系统[J]. 图学学报, 2019, 40(3): 623-630.",
+      "warnings": [
+        "doi_stripped"
+      ]
+    },
+    {
+      "id": "e12",
+      "label_number": 12,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "邢雪琪"
+          },
+          {
+            "lang": "zh",
+            "name": "丁雨童"
+          },
+          {
+            "lang": "zh",
+            "name": "夏唐斌"
+          },
+          {
+            "lang": "zh",
+            "name": "潘尔顺"
+          },
+          {
+            "lang": "zh",
+            "name": "奚立峰"
+          }
+        ],
+        "title": "基于知识图谱的商用飞机维修方案推荐系统集成建模",
+        "type": "J",
+        "journal": "浙江大学学报(工学版)",
+        "year": 2023,
+        "volume": "57",
+        "issue": "3",
+        "pages": "512-521",
+        "doi": "10.3785/j.issn.1008-973X.2023.03.009"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "邢雪琪,丁雨童,夏唐斌,等. 基于知识图谱的商用飞机维修方案推荐系统集成建模[J]. 浙江大学学报(工学版), 2023, 57(3): 512-521.",
+      "warnings": [
+        "doi_stripped"
+      ]
+    },
+    {
+      "id": "e13",
+      "label_number": 13,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Robertson",
+            "given": "S"
+          },
+          {
+            "lang": "en",
+            "family": "Zaragoza",
+            "given": "H"
+          }
+        ],
+        "title": "The probabilistic relevance framework: BM25 and beyond",
+        "type": "J",
+        "journal": "Foundations and Trends in Information Retrieval",
+        "year": 2009,
+        "volume": "3",
+        "issue": "4",
+        "pages": "333-389"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "ROBERTSON S, ZARAGOZA H. The probabilistic relevance framework: BM25 and beyond[J]. Foundations and Trends in Information Retrieval, 2009, 3(4): 333-389.",
+      "warnings": []
+    },
+    {
+      "id": "e14",
+      "label_number": 14,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Cormack",
+            "given": "G V"
+          },
+          {
+            "lang": "en",
+            "family": "Clarke",
+            "given": "C L A"
+          },
+          {
+            "lang": "en",
+            "family": "Buettcher",
+            "given": "S"
+          }
+        ],
+        "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+        "type": "C",
+        "container": "Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval",
+        "year": 2009
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "CORMACK G V, CLARKE C L A, BUETTCHER S. Reciprocal rank fusion outperforms condorcet and individual rank learning methods[C]//Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval. 2009.",
+      "warnings": [
+        "missing_pages"
+      ]
+    },
+    {
+      "id": "e15",
+      "label_number": 15,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Ma",
+            "given": "X"
+          },
+          {
+            "lang": "en",
+            "family": "Gong",
+            "given": "Y"
+          },
+          {
+            "lang": "en",
+            "family": "He",
+            "given": "P"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "Query rewriting in retrieval-augmented large language models",
+        "type": "C",
+        "container": "Proceedings of EMNLP 2023",
+        "year": 2023,
+        "pages": "5303-5315"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "MA X, GONG Y, HE P, et al. Query rewriting in retrieval-augmented large language models[C]//Proceedings of EMNLP 2023. 2023: 5303-5315.",
+      "warnings": []
+    },
+    {
+      "id": "e16",
+      "label_number": 16,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Chen",
+            "given": "J"
+          },
+          {
+            "lang": "en",
+            "family": "Xiao",
+            "given": "S"
+          },
+          {
+            "lang": "en",
+            "family": "Zhang",
+            "given": "P"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "BGE M3-embedding: Multi-lingual, multi-functionality, multi-granularity text embeddings through self-knowledge distillation",
+        "type": "J",
+        "online": true,
+        "journal": "arXiv:2402.03216",
+        "year": 2024
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "CHEN J, XIAO S, ZHANG P, et al. BGE M3-embedding: Multi-lingual, multi-functionality, multi-granularity text embeddings through self-knowledge distillation[J/OL]. arXiv:2402.03216, 2024.",
+      "warnings": []
+    },
+    {
+      "id": "e17",
+      "label_number": 17,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Zhong",
+            "given": "Z"
+          },
+          {
+            "lang": "en",
+            "family": "Liu",
+            "given": "H"
+          },
+          {
+            "lang": "en",
+            "family": "Cui",
+            "given": "X"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "Mix-of-granularity: Optimize the chunking granularity for retrieval-augmented generation",
+        "type": "J",
+        "online": true,
+        "journal": "arXiv:2406.00456",
+        "year": 2024
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "ZHONG Z, LIU H, CUI X, et al. Mix-of-granularity: Optimize the chunking granularity for retrieval-augmented generation[J/OL]. arXiv:2406.00456, 2024.",
+      "warnings": []
+    },
+    {
+      "id": "e18",
+      "label_number": 18,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Lewis",
+            "given": "P"
+          },
+          {
+            "lang": "en",
+            "family": "Perez",
+            "given": "E"
+          },
+          {
+            "lang": "en",
+            "family": "Piktus",
+            "given": "A"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+        "type": "C",
+        "container": "Advances in Neural Information Processing Systems 33",
+        "year": 2020,
+        "pages": "9459-9474"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "LEWIS P, PEREZ E, PIKTUS A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks[C]//Advances in Neural Information Processing Systems 33. 2020: 9459-9474.",
+      "warnings": []
+    },
+    {
+      "id": "e19",
+      "label_number": 19,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Gao",
+            "given": "Y"
+          },
+          {
+            "lang": "en",
+            "family": "Xiong",
+            "given": "Y"
+          },
+          {
+            "lang": "en",
+            "family": "Gao",
+            "given": "X"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "Retrieval-augmented generation for large language models: A survey",
+        "type": "J",
+        "journal": "arXiv preprint arXiv:2312.10997",
+        "year": 2023
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "GAO Y, XIONG Y, GAO X, et al. Retrieval-augmented generation for large language models: A survey[J]. arXiv preprint arXiv:2312.10997, 2023.",
+      "warnings": []
+    },
+    {
+      "id": "e20",
+      "label_number": 20,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Sarmah",
+            "given": "B"
+          },
+          {
+            "lang": "en",
+            "family": "Mehta",
+            "given": "D"
+          },
+          {
+            "lang": "en",
+            "family": "Hall",
+            "given": "B"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "HybridRAG: Integrating knowledge graphs and vector retrieval augmented generation for efficient information extraction",
+        "type": "C",
+        "container": "Proceedings of the 5th ACM International Conference on AI in Finance",
+        "year": 2024,
+        "pages": "608-616"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "SARMAH B, MEHTA D, HALL B, et al. HybridRAG: Integrating knowledge graphs and vector retrieval augmented generation for efficient information extraction[C]//Proceedings of the 5th ACM International Conference on AI in Finance. 2024: 608-616.",
+      "warnings": []
+    },
+    {
+      "id": "e21",
+      "label_number": 21,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "王鑫林"
+          },
+          {
+            "lang": "zh",
+            "name": "李岩"
+          },
+          {
+            "lang": "zh",
+            "name": "马超凡"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "检索增强生成综述: 方法与应用",
+        "type": "J",
+        "journal": "计算机科学",
+        "year": 2026,
+        "volume": "53",
+        "issue": "7"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "王鑫林,李岩,马超凡,等. 检索增强生成综述: 方法与应用[J]. 计算机科学, 2026, 53(7).",
+      "warnings": [
+        "missing_pages"
+      ]
+    },
+    {
+      "id": "e22",
+      "label_number": 22,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Liu",
+            "given": "Y"
+          },
+          {
+            "lang": "en",
+            "family": "Zhou",
+            "given": "Y"
+          },
+          {
+            "lang": "en",
+            "family": "Liu",
+            "given": "Y"
+          },
+          {
+            "lang": "en",
+            "family": "Xu",
+            "given": "Z"
+          },
+          {
+            "lang": "en",
+            "family": "He",
+            "given": "Y"
+          }
+        ],
+        "title": "Intelligent Fault Diagnosis for CNC Through the Integration of Large Language Models and Domain Knowledge Graphs",
+        "type": "J",
+        "journal": "Engineering",
+        "year": 2025,
+        "volume": "53",
+        "pages": "311-322",
+        "doi": "10.1016/j.eng.2025.04.003"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "LIU Y, ZHOU Y, LIU Y, et al. Intelligent Fault Diagnosis for CNC Through the Integration of Large Language Models and Domain Knowledge Graphs[J]. Engineering, 2025, 53: 311-322.",
+      "warnings": [
+        "doi_stripped"
+      ]
+    },
+    {
+      "id": "e23",
+      "label_number": 23,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Asai",
+            "given": "A"
+          },
+          {
+            "lang": "en",
+            "family": "Wu",
+            "given": "Z"
+          },
+          {
+            "lang": "en",
+            "family": "Wang",
+            "given": "Y"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "Self-RAG: Learning to retrieve, generate, and critique through self-reflection",
+        "type": "C",
+        "container": "The Twelfth International Conference on Learning Representations (ICLR)",
+        "year": 2024,
+        "pages": "9112-9141"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "ASAI A, WU Z, WANG Y, et al. Self-RAG: Learning to retrieve, generate, and critique through self-reflection[C]//The Twelfth International Conference on Learning Representations (ICLR). 2024: 9112-9141.",
+      "warnings": []
+    },
+    {
+      "id": "e24",
+      "label_number": 24,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Hong",
+            "given": "G"
+          },
+          {
+            "lang": "en",
+            "family": "Kim",
+            "given": "J"
+          },
+          {
+            "lang": "en",
+            "family": "Kang",
+            "given": "J"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "Why so gullible? Enhancing the robustness of retrieval-augmented models against counterfactual noise",
+        "type": "C",
+        "container": "Findings of NAACL 2024",
+        "year": 2024,
+        "pages": "2474-2495"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "HONG G, KIM J, KANG J, et al. Why so gullible? Enhancing the robustness of retrieval-augmented models against counterfactual noise[C]//Findings of NAACL 2024. 2024: 2474-2495.",
+      "warnings": []
+    },
+    {
+      "id": "e25",
+      "label_number": 25,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "刘泽垣"
+          },
+          {
+            "lang": "zh",
+            "name": "王鹏江"
+          },
+          {
+            "lang": "zh",
+            "name": "宋晓斌"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "大语言模型的幻觉问题研究综述",
+        "type": "J",
+        "journal": "软件学报",
+        "year": 2025,
+        "volume": "36",
+        "issue": "3",
+        "pages": "1152-1185"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "刘泽垣,王鹏江,宋晓斌,等. 大语言模型的幻觉问题研究综述[J]. 软件学报, 2025, 36(3): 1152-1185.",
+      "warnings": []
+    },
+    {
+      "id": "e26",
+      "label_number": 26,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "李刚"
+          },
+          {
+            "lang": "zh",
+            "name": "李银强"
+          },
+          {
+            "lang": "zh",
+            "name": "王洪涛"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "电力设备健康管理知识图谱: 基本概念、关键技术及研究进展",
+        "type": "J",
+        "journal": "电力系统自动化",
+        "year": 2022,
+        "volume": "46",
+        "issue": "03",
+        "pages": "1-13"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "李刚,李银强,王洪涛,等. 电力设备健康管理知识图谱: 基本概念、关键技术及研究进展[J]. 电力系统自动化, 2022, 46(3): 1-13.",
+      "warnings": [
+        "issue_depadded"
+      ]
+    },
+    {
+      "id": "e27",
+      "label_number": 27,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "刘梓权"
+          },
+          {
+            "lang": "zh",
+            "name": "王慧芳"
+          }
+        ],
+        "title": "基于知识图谱技术的电力设备缺陷记录检索方法",
+        "type": "J",
+        "journal": "电力系统自动化",
+        "year": 2018,
+        "volume": "42",
+        "issue": "14",
+        "pages": "158-164"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "刘梓权,王慧芳. 基于知识图谱技术的电力设备缺陷记录检索方法[J]. 电力系统自动化, 2018, 42(14): 158-164.",
+      "warnings": []
+    },
+    {
+      "id": "e28",
+      "label_number": 28,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "戴志辉"
+          },
+          {
+            "lang": "zh",
+            "name": "张富泽"
+          },
+          {
+            "lang": "zh",
+            "name": "张近月"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "基于MacBERT-BiLSTM-CRF模型的继电保护装置缺陷知识图谱构建方法",
+        "type": "J",
+        "journal": "电力系统保护与控制",
+        "year": 2024,
+        "volume": "52",
+        "issue": "20",
+        "pages": "131-143"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "戴志辉,张富泽,张近月,等. 基于MacBERT-BiLSTM-CRF模型的继电保护装置缺陷知识图谱构建方法[J]. 电力系统保护与控制, 2024, 52(20): 131-143.",
+      "warnings": []
+    },
+    {
+      "id": "e29",
+      "label_number": 29,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "李梦哲"
+          }
+        ],
+        "title": "面向电力设备故障诊断的知识图谱检索增强生成推理技术研究",
+        "type": "D",
+        "place": "北京",
+        "publisher": "华北电力大学",
+        "year": 2026
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "李梦哲. 面向电力设备故障诊断的知识图谱检索增强生成推理技术研究[D]. 北京: 华北电力大学, 2026.",
+      "warnings": []
+    },
+    {
+      "id": "e30",
+      "label_number": 30,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "王合庆"
+          }
+        ],
+        "title": "基于检索增强生成的电力标准智能问答系统研究及实现",
+        "type": "D",
+        "place": "上海",
+        "publisher": "东华大学",
+        "year": 2026
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "王合庆. 基于检索增强生成的电力标准智能问答系统研究及实现[D]. 上海: 东华大学, 2026.",
+      "warnings": []
+    },
+    {
+      "id": "e31",
+      "label_number": 31,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "李旭斌"
+          },
+          {
+            "lang": "zh",
+            "name": "田付强"
+          },
+          {
+            "lang": "zh",
+            "name": "郭亦可"
+          }
+        ],
+        "title": "新型电力系统中电力设备健康管理与智能运维关键技术探究",
+        "type": "J",
+        "journal": "电网技术",
+        "year": 2023,
+        "volume": "47",
+        "issue": "09",
+        "pages": "3710-3727"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "李旭斌,田付强,郭亦可. 新型电力系统中电力设备健康管理与智能运维关键技术探究[J]. 电网技术, 2023, 47(9): 3710-3727.",
+      "warnings": [
+        "issue_depadded"
+      ]
+    },
+    {
+      "id": "e32",
+      "label_number": 32,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "陈晓红"
+          },
+          {
+            "lang": "zh",
+            "name": "傅文润"
+          },
+          {
+            "lang": "zh",
+            "name": "刘朝明"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "人工智能大模型在电力设备运维场景中的应用探讨",
+        "type": "J",
+        "journal": "中国工程科学",
+        "year": 2025,
+        "volume": "27",
+        "issue": "01",
+        "pages": "180-192"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "陈晓红,傅文润,刘朝明,等. 人工智能大模型在电力设备运维场景中的应用探讨[J]. 中国工程科学, 2025, 27(1): 180-192.",
+      "warnings": [
+        "issue_depadded"
+      ]
+    },
+    {
+      "id": "e33",
+      "label_number": 33,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "杨茜"
+          }
+        ],
+        "title": "基于数据驱动的火电厂关键辅机设备故障诊断技术研究",
+        "type": "D",
+        "place": "杭州",
+        "publisher": "浙江大学",
+        "year": 2017
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "杨茜. 基于数据驱动的火电厂关键辅机设备故障诊断技术研究[D]. 杭州: 浙江大学, 2017.",
+      "warnings": []
+    },
+    {
+      "id": "e34",
+      "label_number": 34,
+      "fields": {
+        "authors": [],
+        "title": "《火力发电厂智能运维 设备智能管理系统》团体标准编制说明",
+        "type": "R",
+        "online": true,
+        "access_date": "2026-11-20",
+        "url": "https://www.ttbz.org.cn/upload/file/20230926/6383133687168374019728429.pdf"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "《火力发电厂智能运维 设备智能管理系统》团体标准编制说明[R/OL]. [2026-11-20]. https://www.ttbz.org.cn/upload/file/20230926/6383133687168374019728429.pdf.",
+      "warnings": []
+    },
+    {
+      "id": "e35",
+      "label_number": 35,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "韩福荣"
+          }
+        ],
+        "title": "现代质量管理学",
+        "type": "M",
+        "edition": "5版",
+        "place": "北京",
+        "publisher": "机械工业出版社",
+        "year": 2024
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "韩福荣. 现代质量管理学[M]. 5版. 北京: 机械工业出版社, 2024.",
+      "warnings": []
+    },
+    {
+      "id": "e36",
+      "label_number": 36,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Juran",
+            "given": "J M"
+          }
+        ],
+        "title": "The quality trilogy: A universal approach to managing for quality",
+        "type": "J",
+        "journal": "Quality Progress",
+        "year": 1986,
+        "volume": "19",
+        "issue": "8",
+        "pages": "19-24"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "JURAN J M. The quality trilogy: A universal approach to managing for quality[J]. Quality Progress, 1986, 19(8): 19-24.",
+      "warnings": []
+    },
+    {
+      "id": "e37",
+      "label_number": 37,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "国家市场监督管理总局"
+          },
+          {
+            "lang": "zh",
+            "name": "国家标准化管理委员会"
+          }
+        ],
+        "title": "标准化工作导则 第1部分: 标准化文件的结构和起草规则",
+        "type": "S",
+        "standard_no": "GB/T 1.1—2020",
+        "place": "北京",
+        "publisher": "中国标准出版社",
+        "year": 2020
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "国家市场监督管理总局,国家标准化管理委员会. 标准化工作导则 第1部分: 标准化文件的结构和起草规则: GB/T 1.1—2020[S]. 北京: 中国标准出版社, 2020.",
+      "warnings": []
+    },
+    {
+      "id": "e38",
+      "label_number": 38,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "劳顿 K C"
+          },
+          {
+            "lang": "zh",
+            "name": "劳顿 J P"
+          }
+        ],
+        "title": "管理信息系统",
+        "type": "M",
+        "edition": "原书第15版",
+        "translators": "黄丽华, 俞东慧, 译",
+        "place": "北京",
+        "publisher": "机械工业出版社",
+        "year": 2018
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "劳顿 K C,劳顿 J P. 管理信息系统[M]. 原书第15版. 黄丽华, 俞东慧, 译. 北京: 机械工业出版社, 2018.",
+      "warnings": []
+    },
+    {
+      "id": "e39",
+      "label_number": 39,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "陶黎娟"
+          }
+        ],
+        "title": "设计科学与企业信息系统研究框架初探",
+        "type": "J",
+        "journal": "科技管理研究",
+        "year": 2009,
+        "issue": "1",
+        "pages": "244-247"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "陶黎娟. 设计科学与企业信息系统研究框架初探[J]. 科技管理研究, 2009, (1): 244-247.",
+      "warnings": []
+    },
+    {
+      "id": "e40",
+      "label_number": 40,
+      "fields": {
+        "authors": [
+          {
+            "lang": "en",
+            "family": "Hevner",
+            "given": "A R"
+          },
+          {
+            "lang": "en",
+            "family": "March",
+            "given": "S T"
+          },
+          {
+            "lang": "en",
+            "family": "Park",
+            "given": "J"
+          }
+        ],
+        "authors_truncated": true,
+        "title": "Design science in information systems research",
+        "type": "J",
+        "journal": "MIS Quarterly",
+        "year": 2004,
+        "volume": "28",
+        "issue": "1",
+        "pages": "75-105"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "HEVNER A R, MARCH S T, PARK J, et al. Design science in information systems research[J]. MIS Quarterly, 2004, 28(1): 75-105.",
+      "warnings": []
+    },
+    {
+      "id": "e41",
+      "label_number": 41,
+      "fields": {
+        "authors": [
+          {
+            "lang": "zh",
+            "name": "赫伯特·西蒙"
+          }
+        ],
+        "title": "关于人为事物的科学",
+        "type": "M",
+        "place": "北京",
+        "publisher": "解放军出版社",
+        "year": 1985,
+        "pages": "4"
+      },
+      "options": {
+        "strip_doi": true
+      },
+      "expected": "赫伯特·西蒙. 关于人为事物的科学[M]. 北京: 解放军出版社, 1985: 4.",
+      "warnings": []
+    }
+  ]
+}
