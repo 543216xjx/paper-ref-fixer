@@ -1,4 +1,4 @@
-# gbt7714-ref-fixer — 参考文献"最后一公里"整理 Skill
+# chinese-ref-crossref-fixer — 中文论文参考文献格式与交叉引用整理 Skill
 
 把中文 Word 文档（论文/开题报告/课程作业）里**手打、格式混乱的参考文献列表**，一键整理成 GB/T 7714-2015 风格：
 
@@ -16,7 +16,7 @@
 
 依赖：Python ≥ 3.9（无任何第三方包）。
 
-把整个 `gbt7714-ref-fixer/` 文件夹放进宿主 Skill 目录：
+把整个 `chinese-ref-crossref-fixer/` 文件夹放进宿主 Skill 目录：
 
 | 宿主 | 目录 |
 |---|---|
