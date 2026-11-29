@@ -1,0 +1,261 @@
+{
+ "options": {
+  "strip_doi": true
+ },
+ "entries": [
+  {
+   "id": "e1",
+   "label_number": 1,
+   "source_p_index": 5,
+   "original_text": "[1] Polanyi M. The tacit dimension[M]. London: Routledge, 1966.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "en",
+      "family": "Polanyi",
+      "given": "M"
+     }
+    ],
+    "title": "The tacit dimension",
+    "type": "M",
+    "place": "London",
+    "publisher": "Routledge",
+    "year": 1966
+   },
+   "rendered": "POLANYI M. The tacit dimension[M]. London: Routledge, 1966.",
+   "warnings": [],
+   "confidence": 0.99,
+   "needs_review": []
+  },
+  {
+   "id": "e2",
+   "label_number": 2,
+   "source_p_index": 6,
+   "original_text": "[2] Nonaka I, Toyama R, Konno N. SECI, Ba and leadership: a unified model of dynamic knowledge creation[J]. Long Range Planning, 2000, 33(01): 5-34. DOI: 10.1016/S0024-6301(99)00115-6.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "en",
+      "family": "Nonaka",
+      "given": "I"
+     },
+     {
+      "lang": "en",
+      "family": "Toyama",
+      "given": "R"
+     },
+     {
+      "lang": "en",
+      "family": "Konno",
+      "given": "N"
+     }
+    ],
+    "title": "SECI, Ba and leadership: a unified model of dynamic knowledge creation",
+    "type": "J",
+    "journal": "Long Range Planning",
+    "year": 2000,
+    "volume": "33",
+    "issue": "01",
+    "pages": "5-34",
+    "doi": "10.1016/S0024-6301(99)00115-6"
+   },
+   "rendered": "NONAKA I, TOYAMA R, KONNO N. SECI, Ba and leadership: a unified model of dynamic knowledge creation[J]. Long Range Planning, 2000, 33(1): 5-34.",
+   "warnings": [
+    {
+     "code": "doi_stripped",
+     "msg": "DOI 已按选项剥离: 10.1016/S0024-6301(99)00115-6"
+    },
+    {
+     "code": "issue_depadded",
+     "msg": "期号去零填充: (01)→(1)"
+    }
+   ],
+   "confidence": 0.99,
+   "needs_review": []
+  },
+  {
+   "id": "e3",
+   "label_number": 3,
+   "source_p_index": 7,
+   "original_text": "[3] 王众托. 知识系统工程[M]. 北京: 科学出版社, 2004.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "zh",
+      "name": "王众托"
+     }
+    ],
+    "title": "知识系统工程",
+    "type": "M",
+    "place": "北京",
+    "publisher": "科学出版社",
+    "year": 2004
+   },
+   "rendered": "王众托. 知识系统工程[M]. 北京: 科学出版社, 2004.",
+   "warnings": [],
+   "confidence": 0.99,
+   "needs_review": []
+  },
+  {
+   "id": "e4",
+   "label_number": 4,
+   "source_p_index": 8,
+   "original_text": "[4] Hevner A R, March S T, Park J, et al. Design science in information systems research[J]. MIS Quarterly, 2004, 28(1): 75-105.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "en",
+      "family": "Hevner",
+      "given": "A R"
+     },
+     {
+      "lang": "en",
+      "family": "March",
+      "given": "S T"
+     },
+     {
+      "lang": "en",
+      "family": "Park",
+      "given": "J"
+     }
+    ],
+    "authors_truncated": true,
+    "title": "Design science in information systems research",
+    "type": "J",
+    "journal": "MIS Quarterly",
+    "year": 2004,
+    "volume": "28",
+    "issue": "1",
+    "pages": "75-105"
+   },
+   "rendered": "HEVNER A R, MARCH S T, PARK J, et al. Design science in information systems research[J]. MIS Quarterly, 2004, 28(1): 75-105.",
+   "warnings": [],
+   "confidence": 0.99,
+   "needs_review": []
+  },
+  {
+   "id": "e5",
+   "label_number": 5,
+   "source_p_index": 9,
+   "original_text": "[5] Lewis P, Perez E, Piktus A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks[C]//Advances in Neural Information Processing Systems 33. 2020: 9459-9474.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "en",
+      "family": "Lewis",
+      "given": "P"
+     },
+     {
+      "lang": "en",
+      "family": "Perez",
+      "given": "E"
+     },
+     {
+      "lang": "en",
+      "family": "Piktus",
+      "given": "A"
+     }
+    ],
+    "authors_truncated": true,
+    "title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+    "type": "C",
+    "container": "Advances in Neural Information Processing Systems 33",
+    "year": 2020,
+    "pages": "9459-9474"
+   },
+   "rendered": "LEWIS P, PEREZ E, PIKTUS A, et al. Retrieval-augmented generation for knowledge-intensive NLP tasks[C]//Advances in Neural Information Processing Systems 33. 2020: 9459-9474.",
+   "warnings": [],
+   "confidence": 0.99,
+   "needs_review": []
+  },
+  {
+   "id": "e6",
+   "label_number": 6,
+   "source_p_index": 10,
+   "original_text": "[6] 张三, 李四, 王五, 赵六. 检索增强生成综述[J]. 计算机学报, 2024, 47(03): 512-530.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "zh",
+      "name": "张三"
+     },
+     {
+      "lang": "zh",
+      "name": "李四"
+     },
+     {
+      "lang": "zh",
+      "name": "王五"
+     },
+     {
+      "lang": "zh",
+      "name": "赵六"
+     }
+    ],
+    "title": "检索增强生成综述",
+    "type": "J",
+    "journal": "计算机学报",
+    "year": 2024,
+    "volume": "47",
+    "issue": "03",
+    "pages": "512-530"
+   },
+   "rendered": "张三,李四,王五,等. 检索增强生成综述[J]. 计算机学报, 2024, 47(3): 512-530.",
+   "warnings": [
+    {
+     "code": "issue_depadded",
+     "msg": "期号去零填充: (03)→(3)"
+    }
+   ],
+   "confidence": 0.99,
+   "needs_review": []
+  },
+  {
+   "id": "e7",
+   "label_number": 7,
+   "source_p_index": 11,
+   "original_text": "[7] 国家市场监督管理总局. 信息技术 服务管理 第1部分: 要求: GB/T 24405.1—2009[S]. 北京: 中国标准出版社, 2009.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "zh",
+      "name": "国家市场监督管理总局"
+     }
+    ],
+    "title": "信息技术 服务管理 第1部分: 要求",
+    "type": "S",
+    "standard_no": "GB/T 24405.1—2009",
+    "place": "北京",
+    "publisher": "中国标准出版社",
+    "year": 2009
+   },
+   "rendered": "国家市场监督管理总局. 信息技术 服务管理 第1部分: 要求: GB/T 24405.1—2009[S]. 北京: 中国标准出版社, 2009.",
+   "warnings": [],
+   "confidence": 0.99,
+   "needs_review": []
+  },
+  {
+   "id": "e8",
+   "label_number": 8,
+   "source_p_index": 12,
+   "original_text": "[8] 中国信息通信研究院. 人工智能发展报告[R/OL]. [2025-06-01]. http://www.caict.ac.cn/demo/report.pdf.",
+   "fields": {
+    "authors": [
+     {
+      "lang": "zh",
+      "name": "中国信息通信研究院"
+     }
+    ],
+    "title": "人工智能发展报告",
+    "type": "R",
+    "online": true,
+    "access_date": "2025-06-01",
+    "url": "http://www.caict.ac.cn/demo/report.pdf"
+   },
+   "rendered": "中国信息通信研究院. 人工智能发展报告[R/OL]. [2025-06-01]. http://www.caict.ac.cn/demo/report.pdf.",
+   "warnings": [],
+   "confidence": 0.99,
+   "needs_review": []
+  }
+ ]
+}

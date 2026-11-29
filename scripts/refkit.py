@@ -77,7 +77,7 @@ def serialize_xml(root, raw):
     for prefix, uri in out_decls.items():
         if prefix not in orig_decls:
             extra += (' xmlns:%s="%s"' % (prefix, uri)) if prefix else (' xmlns="%s"' % uri)
-    merged = orig[:-1] + extra + ">"
+    merged = (orig[:-2] if orig.endswith("/>") else orig[:-1]) + extra + ">"
     out = merged + out[m.end():]
     decl = re.match(rb"(<\?xml[^>]*\?>)", raw)
     decl = decl.group(1) if decl else b'<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
@@ -91,6 +91,12 @@ def rewrite_zip(src, dst, replacements):
             if data is None:
                 data = zin.read(item.filename)
             zout.writestr(item, data)
+        # Parts created during apply (e.g. numbering.xml when the source has
+        # none) must be added, not just replaced — otherwise rels dangle.
+        existing = set(zin.namelist())
+        for name, data in replacements.items():
+            if name not in existing:
+                zout.writestr(name, data)
 
 
 def read_part(zf, name):
