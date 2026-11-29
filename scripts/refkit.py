@@ -903,8 +903,25 @@ def cmd_verify(args):
     uncited = [eid for eid, bm in plan["bookmarks"].items() if bm not in cited_bms]
 
     entry_pidx = {op["p_index"] for op in plan["entry_ops"]}
-    orig_texts = Counter(pd["text"] for pd in orig_data["paragraphs"] if pd["p_index"] not in entry_pidx)
-    out_texts = Counter(pd["text"] for pd in out_data["paragraphs"]
+    # 无损比对剔除"引用编号"本身：原文挖掉手打 [n] 候选与旧域缓存，输出挖掉新域缓存。
+    # 否则重排改变缓存编号时（[6][5]->[5][6]）会误报。
+    orig_cands = {}
+    for c in orig_data["citation_candidates"]:
+        orig_cands.setdefault(c["p_index"], []).append(c)
+
+    def stripped(pd, cands):
+        text = pd["text"]
+        mask = bytearray(len(text))
+        for s, e, ri in pd["spans"]:
+            if pd["runs"][ri].get("field_result"):
+                mask[s:e] = b"\x01" * (e - s)
+        for c in cands:
+            mask[c["char_start"]:c["char_end"]] = b"\x01" * (c["char_end"] - c["char_start"])
+        return "".join(ch for i, ch in enumerate(text) if not mask[i])
+
+    orig_texts = Counter(stripped(pd, orig_cands.get(pd["p_index"], []))
+                         for pd in orig_data["paragraphs"] if pd["p_index"] not in entry_pidx)
+    out_texts = Counter(stripped(pd, []) for pd in out_data["paragraphs"]
                         if not (pd["num_pr"] and pd["num_pr"]["num_id"] == num_id))
     check("untouched_paragraphs_lossless", orig_texts == out_texts,
           "diff=%s" % str((orig_texts - out_texts) + (out_texts - orig_texts))[:300])
